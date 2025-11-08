@@ -1,0 +1,82 @@
+.step-section {
+  padding: 100px 0;
+  background: linear-gradient(135deg, var(--color-dark-navy) 0%, #2D2D2D 100%);
+  color: var(--color-white);
+}
+
+.step-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.step-header {
+  margin-bottom: 64px;
+}
+
+.step-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: rgba(220, 38, 38, 0.9);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 16px;
+}
+
+.step-title {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-white);
+  margin: 0;
+  max-width: 800px;
+}
+
+.step-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.step-card {
+  padding: 32px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.step-number {
+  font-size: 72px;
+  font-weight: 700;
+  color: rgba(220, 38, 38, 0.9);
+  line-height: 1;
+  margin-bottom: 24px;
+}
+
+.step-card-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--color-white);
+  margin: 0 0 16px 0;
+}
+
+.step-card-description {
+  font-size: 16px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.8);
+  margin: 0;
+}
+
+@media (max-width: 968px) {
+  .step-cards {
+    grid-template-columns: 1fr;
+  }
+  
+  .step-title {
+    font-size: 36px;
+  }
+  
+  .step-number {
+    font-size: 56px;
+  }
+}
+

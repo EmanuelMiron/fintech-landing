@@ -1,0 +1,41 @@
+.integrations {
+  padding: 60px 0;
+  background-color: var(--color-white);
+}
+
+.integrations-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.integration-logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  flex-wrap: wrap;
+}
+
+.integration-logo {
+  font-size: 32px;
+  font-weight: 600;
+  color: var(--color-dark-grey);
+  opacity: 0.7;
+  transition: opacity 0.3s ease;
+}
+
+.integration-logo:hover {
+  opacity: 1;
+}
+
+@media (max-width: 768px) {
+  .integration-logos {
+    gap: 40px;
+  }
+  
+  .integration-logo {
+    font-size: 24px;
+  }
+}
+

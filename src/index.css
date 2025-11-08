@@ -1,0 +1,65 @@
+/* Using system Helvetica fonts - Helvetica Neue is typically available on most systems */
+
+:root {
+  /* Brand Colors */
+  --color-teal: #DC2626;
+  --color-light-blue: #E9F3F4;
+  --color-dark-navy: #1A1A1A;
+  --color-dark-grey: #1D1E20;
+  --color-white: #FFFFFF;
+  --color-light-grey: #F5F5F5;
+  
+  /* Typography */
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--color-white);
+  color: var(--color-dark-grey);
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+input {
+  font-family: inherit;
+  outline: none;
+}
+
+/* Responsive breakpoints */
+@media (max-width: 768px) {
+  body {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,162 @@
+.why-us {
+  padding: 100px 0;
+  background-color: var(--color-white);
+}
+
+.why-us-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.why-us-header {
+  text-align: center;
+  margin-bottom: 64px;
+}
+
+.why-us-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.stat-card {
+  padding: 32px;
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.stat-number {
+  font-size: 64px;
+  font-weight: 700;
+  color: var(--color-teal);
+  margin-bottom: 16px;
+}
+
+.stat-label {
+  font-size: 16px;
+  color: var(--color-dark-grey);
+  font-weight: 500;
+}
+
+.stat-text {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--color-dark-grey);
+  margin-bottom: 24px;
+}
+
+.transaction-icons {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.transaction-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.transaction-icon.red {
+  background-color: var(--color-teal);
+}
+
+.transaction-icon.navy {
+  background-color: var(--color-dark-navy);
+}
+
+.transaction-arrows {
+  display: flex;
+  align-items: center;
+}
+
+.stat-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--color-dark-grey);
+  margin-bottom: 12px;
+}
+
+.stat-description {
+  font-size: 16px;
+  color: #666;
+  line-height: 1.6;
+}
+
+.summary-card {
+  grid-column: span 1;
+}
+
+.summary-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.summary-label {
+  font-size: 14px;
+  color: var(--color-dark-grey);
+  font-weight: 600;
+}
+
+.summary-dropdown {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--color-dark-grey);
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.summary-amount {
+  font-size: 48px;
+  font-weight: 700;
+  color: var(--color-dark-grey);
+  margin-bottom: 24px;
+}
+
+.chart-container {
+  position: relative;
+  width: 100%;
+  height: 120px;
+}
+
+.chart {
+  width: 100%;
+  height: 100%;
+}
+
+.chart-labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+  padding: 0 4px;
+}
+
+.chart-label {
+  font-size: 12px;
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  .why-us-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .stat-number {
+    font-size: 48px;
+  }
+  
+  .summary-amount {
+    font-size: 36px;
+  }
+}
+

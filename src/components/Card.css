@@ -1,0 +1,51 @@
+.card {
+  border-radius: 12px;
+  padding: 24px;
+  transition: all 0.3s ease;
+}
+
+.card-default {
+  background-color: var(--color-white);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card-feature {
+  background-color: var(--color-white);
+  border: 1px solid #e0e0e0;
+}
+
+.card-feature:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.card-stat {
+  background-color: var(--color-light-grey);
+  border-radius: 12px;
+}
+
+.card-step {
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+}
+
+.card-plan {
+  background-color: var(--color-white);
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  position: relative;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.card-plan:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.card-plan.premium {
+  background: linear-gradient(135deg, var(--color-dark-navy) 0%, #2D2D2D 100%);
+  border-color: var(--color-teal);
+  color: var(--color-white);
+}
+
